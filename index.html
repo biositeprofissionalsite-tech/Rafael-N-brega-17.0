@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rafael | Private Brokerage - Sudoeste Brasília</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+:root {
+--gold:#C5A059;
+--dark:#050505;
+--bg-card:#111111;
+--white:#ffffff;
+--gray:#888888;
+--font-title:'Cinzel', serif;
+--font-main:'Montserrat', sans-serif;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--dark);color:var(--white);font-family:var(--font-main);overflow-x:hidden}
+
+header{
+min-height:50vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:radial-gradient(circle,#1a1a1a,#000);
+padding:20px;
+border-bottom:1px solid rgba(197,160,89,.3);
+}
+
+header h1{
+font-family:var(--font-title);
+font-size:clamp(2.5rem,5vw,4.5rem);
+letter-spacing:8px;
+text-transform:uppercase;
+}
+
+header h1 span{
+color:var(--gold);
+display:block;
+font-size:.35em;
+margin-top:10px;
+}
+
+header p{
+margin-top:20px;
+letter-spacing:4px;
+color:var(--gray);
+font-size:.9rem;
+text-transform:uppercase;
+}
+
+.portfolio{padding:60px 20px;max-width:1200px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:50px}
+
+.card{
+background:var(--bg-card);
+border:1px solid rgba(255,255,255,.05);
+border-radius:4px;
+overflow:hidden;
+transition:.4s;
+display:flex;
+flex-direction:column;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 20px 50px rgba(0,0,0,.7);
+border-color:rgba(197,160,89,.5);
+}
+
+.pdf-container{
+width:100%;
+height:480px;
+border-bottom:2px solid var(--gold);
+background:#000;
+}
+
+.pdf-container iframe{
+width:100%;
+height:100%;
+border:0;
+}
+
+.video-container{
+position:relative;
+width:100%;
+padding-top:56.25%;
+border-bottom:2px solid var(--gold);
+}
+
+.video-container iframe{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+border:0;
+}
+
+.card-content{padding:25px;text-align:center;flex-grow:1}
+.card-title{font-family:var(--font-title);color:var(--gold);font-size:1.3rem;margin-bottom:15px}
+.card-text{font-size:.85rem;color:var(--gray);margin-bottom:20px;line-height:1.5}
+
+.card-buttons{display:flex;gap:15px;margin-top:auto}
+
+.btn{
+flex:1;
+padding:14px;
+text-decoration:none;
+text-align:center;
+font-weight:600;
+font-size:.75rem;
+text-transform:uppercase;
+letter-spacing:1px;
+transition:.3s;
+border-radius:2px;
+}
+
+.btn-primary{background:var(--gold);color:#000}
+.btn-secondary{border:1px solid var(--gray);color:#fff}
+.btn:hover{filter:brightness(1.2)}
+
+.whatsapp-float{
+position:fixed;
+bottom:40px;
+right:40px;
+background:#25d366;
+width:65px;
+height:65px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:32px;
+color:#fff;
+z-index:999;
+box-shadow:0 10px 25px rgba(37,211,102,.3);
+text-decoration:none;
+}
+
+footer{
+text-align:center;
+padding:60px 20px;
+border-top:1px solid #222;
+margin-top:80px;
+color:var(--gray);
+font-size:.8rem;
+}
+</style>
+</head>
+
+<body>
+
+<a href="https://wa.me/5561985309658" class="whatsapp-float" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<header>
+<h1>Rafael<span>Private Brokerage</span></h1>
+<p>Condomínios Sudoeste | Brasília</p>
+</header>
+
+<section class="portfolio">
+<div class="grid">
+
+<!-- DIAMANTE -->
+<div class="card">
+<div class="pdf-container">
+<iframe src="diamante.pdf"></iframe>
+</div>
+<div class="card-content">
+<h3 class="card-title">Condomínio Diamante</h3>
+<p class="card-text">Residencial DIAMANTE – Quadra 500 do Sudoeste.</p>
+<div class="card-buttons">
+<a href="diamante.pdf" class="btn btn-primary" target="_blank">Abrir PDF</a>
+<a href="https://wa.me/5561985309658" class="btn btn-secondary">WhatsApp</a>
+</div>
+</div>
+</div>
+
+<!-- RUBI -->
+<div class="card">
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/Dolwptz_wCU"></iframe>
+</div>
+<div class="pdf-container">
+<iframe src="rubi.pdf"></iframe>
+</div>
+<div class="card-content">
+<h3 class="card-title">Condomínio Rubi</h3>
+<div class="card-buttons">
+<a href="rubi.pdf" class="btn btn-primary" target="_blank">Abrir PDF</a>
+<a href="https://wa.me/5561985309658" class="btn btn-secondary">WhatsApp</a>
+</div>
+</div>
+</div>
+
+<!-- ESMERALDA -->
+<div class="card">
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/y4Jm8l1yZ3Q"></iframe>
+</div>
+<div class="pdf-container">
+<iframe src="esmeralda.pdf"></iframe>
+</div>
+<div class="card-content">
+<h3 class="card-title">Condomínio Esmeralda</h3>
+<div class="card-buttons">
+<a href="esmeralda.pdf" class="btn btn-primary" target="_blank">Abrir PDF</a>
+<a href="https://wa.me/5561985309658" class="btn btn-secondary">WhatsApp</a>
+</div>
+</div>
+</div>
+
+<!-- AMETISTA -->
+<div class="card">
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/5bN-meqw9Gc"></iframe>
+</div>
+<div class="pdf-container">
+<iframe src="ametista.pdf"></iframe>
+</div>
+<div class="card-content">
+<h3 class="card-title">Condomínio Ametista</h3>
+<div class="card-buttons">
+<a href="ametista.pdf" class="btn btn-primary" target="_blank">Abrir PDF</a>
+<a href="https://wa.me/5561985309658" class="btn btn-secondary">WhatsApp</a>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<footer>
+Rafael Private Brokerage • 2026
+</footer>
+
+</body>
+</html>
